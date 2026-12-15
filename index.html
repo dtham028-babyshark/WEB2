@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Tuyển sinh Đại học Thái Bình</title>
+<meta name="claude:search" content="Trang tuyển sinh sáng, tông xanh nước biển và trắng, tối ưu cho điện thoại, của Đại học Thái Bình năm 2026. Có số liệu nhanh, danh sách 10 ngành chia theo nhóm, năm phương thức xét tuyển, tổ hợp môn và form đăng ký tư vấn. Giống một landing page tuyển sinh đại học hiện đại.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A2A5E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--navy:#0A2A5E;--blue:#0B5FD8;--sky:#E8F1FF;--line:#D6E4FA;--ink:#0B1B33;--mut:#51627d;--r:18px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{background:var(--navy);scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:#fff;color:var(--ink);font:400 16px/1.6 'Be Vietnam Pro',system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:84px;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:99px;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s;font-family:inherit}
+.btn:active{transform:scale(.97)}
+.b1{background:#fff;color:var(--navy);box-shadow:0 6px 20px rgba(0,20,60,.25)}
+.b2{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.b3{background:var(--blue);color:#fff;box-shadow:0 6px 18px rgba(11,95,216,.35)}
+.btn{transition:transform .22s,box-shadow .22s,background .22s,border-color .22s,color .22s}
+.card,.stat{transition:transform .25s,box-shadow .25s,background .25s}
+.tab{transition:background .2s,border-color .2s,color .2s}
+:focus-visible{outline:3px solid #8CC4FF;outline-offset:2px}
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:50;pointer-events:none}
+@media(hover:hover){
+.b1:hover{background:#DCEBFF;transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,20,60,.35)}
+.b2:hover{background:rgba(255,255,255,.18);border-color:#fff;transform:translateY(-3px)}
+.bar .b2:hover{background:var(--sky);border-color:var(--blue)}
+.b3:hover{background:#0848B0;transform:translateY(-3px);box-shadow:0 12px 26px rgba(11,95,216,.45)}
+header nav a{position:relative;padding:6px 0}
+header nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#8CC4FF;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+header nav a:hover::after{transform:scaleX(1)}
+.logo{transition:opacity .2s}.logo:hover{opacity:.82}
+.tab:hover{border-color:var(--blue);background:var(--sky)}
+.tab[aria-selected=true]:hover{background:var(--navy);border-color:var(--navy)}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(10,42,94,.14);background:#DCEBFF}
+.stat:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(10,42,94,.16)}
+.steps li:hover{border-color:var(--blue)}
+summary:hover{color:var(--blue)}}
+header{position:sticky;top:0;z-index:20;background:rgba(10,42,94,.92);backdrop-filter:blur(10px);padding-top:env(safe-area-inset-top,0px);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;line-height:1.15}
+.logo svg{width:36px;height:36px}.logo small{display:block;font-weight:400;font-size:11px;opacity:.7;letter-spacing:.04em}
+header nav{display:none;gap:28px;font-size:14px;font-weight:500}
+header .btn{min-height:40px;padding:0 18px;font-size:14px}
+.hero{position:relative;background:linear-gradient(165deg,#0A2A5E 0%,#0B4DB5 70%,#1E7BF0 100%);color:#fff;padding:56px 0 120px;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative}
+.tag{display:inline-block;padding:6px 14px;border-radius:99px;background:rgba(255,255,255,.14);font-size:13px;font-weight:500;margin-bottom:18px}
+h1{font-size:clamp(34px,9.5vw,60px);line-height:1.12;font-weight:800;letter-spacing:-.02em;max-width:14em}
+.hero p{margin-top:18px;font-size:17px;opacity:.88;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:70px;display:block}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:-64px;position:relative;z-index:2}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 16px;box-shadow:0 10px 30px rgba(10,42,94,.1)}
+.stat b{display:block;font-size:30px;line-height:1.1;color:var(--blue);font-weight:800}
+.stat span{font-size:13px;color:var(--mut)}
+section{padding:64px 0 0}
+.eyebrow{color:var(--blue);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+h2{font-size:clamp(26px,6.5vw,38px);line-height:1.2;font-weight:800;color:var(--navy);margin:8px 0 22px;letter-spacing:-.01em}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:42px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--navy);font:500 14px inherit;font-family:inherit;cursor:pointer}
+.tab[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.grid{display:grid;gap:12px;grid-template-columns:1fr}
+.card{display:flex;align-items:center;gap:14px;background:var(--sky);border-radius:var(--r);padding:16px}
+.card i{flex:none;width:44px;height:44px;border-radius:14px;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 16px/1 'Be Vietnam Pro',sans-serif;font-style:normal}
+.card b{font-weight:700;color:var(--navy);line-height:1.3}.card small{display:block;color:var(--mut);font-size:13px}
+.steps{list-style:none;counter-reset:s;display:grid;gap:12px}
+.steps li{counter-increment:s;position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 16px 66px}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:16px;width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps b{color:var(--navy)}.steps span{display:block;color:var(--mut);font-size:14px}
+details{margin-top:16px;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+summary{font-weight:700;color:var(--navy);cursor:pointer;min-height:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{padding:6px 12px;border-radius:99px;background:var(--sky);color:var(--navy);font-size:13px;font-weight:500}
+.feat{display:grid;gap:12px}
+.feat div{border-left:4px solid var(--blue);background:var(--sky);border-radius:0 var(--r) var(--r) 0;padding:16px 18px}
+.feat b{display:block;color:var(--navy);font-size:18px}.feat span{color:var(--mut);font-size:14px}
+.reg{margin-top:64px;background:linear-gradient(165deg,#0A2A5E,#0B4DB5);color:#fff;padding:52px 0}
+.reg h2{color:#fff}.reg p{opacity:.85;margin-bottom:22px}
+form{display:grid;gap:12px;max-width:520px}
+input,select{width:100%;min-height:50px;border-radius:14px;border:0;padding:0 16px;font:400 16px inherit;font-family:inherit;color:var(--ink);background:#fff}
+.ok{display:none;margin-top:14px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.16)}
+footer{background:#071F47;color:#fff;padding:34px 0 40px;font-size:14px;opacity:1}
+footer p{opacity:.75;margin-top:6px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;gap:10px}
+.bar .btn{flex:1}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.rv.on{opacity:1;transform:none}
+@media(min-width:760px){
+body{padding-bottom:0}.bar{display:none}header nav{display:flex}
+.stats{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:repeat(3,1fr)}
+.steps{grid-template-columns:repeat(2,1fr)}.feat{grid-template-columns:repeat(2,1fr)}
+.hero{padding:96px 0 150px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="logo" href="#" aria-label="Đại học Thái Bình"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#8CC4FF"/></linearGradient></defs><path d="M5 35V15l6-9 6 9v20ZM23 35V15l6-9 6 9v20Z" fill="url(#g)"/><path d="M11 17v15M29 17v15" stroke="#0A2A5E" stroke-width="1.4" stroke-linecap="round" opacity=".5"/><path d="M3 37.5h34" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="9" r="2.1" fill="#8CC4FF"/></svg><span>Đại học Thái Bình<small>TUYỂN SINH 2026</small></span></a>
+<nav><a href="#nganh">Ngành học</a><a href="#xettuyen">Xét tuyển</a><a href="#vi-sao">Vì sao chọn TBU</a></nav>
+<a class="btn b1" href="#dangky">Đăng ký</a>
+</div>
+</header>
+
+<div class="hero">
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="wrap">
+<span class="tag">Tuyển sinh đại học chính quy 2026</span>
+<h1>Mở lối tương lai cùng Đại học Thái Bình</h1>
+<p>10 ngành đào tạo, 5 phương thức xét tuyển và một mức học phí giữ nguyên suốt 4 năm.</p>
+<div class="cta"><a class="btn b1" href="#dangky">Đăng ký tư vấn</a><a class="btn b2" href="#nganh">Xem ngành học</a></div>
+</div>
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C240 80 480 0 720 30s480 50 720 10V70H0Z" fill="#fff"/></svg>
+</div>
+
+<div class="wrap">
+<div class="stats">
+<div class="stat"><b>1.086</b><span>chỉ tiêu dự kiến</span></div>
+<div class="stat"><b>10</b><span>ngành đào tạo</span></div>
+<div class="stat"><b>5</b><span>phương thức xét tuyển</span></div>
+<div class="stat"><b>15–18</b><span>điểm sàn (thang 30)</span></div>
+</div>
+
+<section id="nganh" class="rv">
+<div class="eyebrow">Ngành đào tạo</div>
+<h2>Mười ngành, ba hướng đi</h2>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section id="xettuyen" class="rv">
+<div class="eyebrow">Xét tuyển</div>
+<h2>Năm phương thức, chọn cách hợp với bạn</h2>
+<ol class="steps">
+<li><b>Điểm thi tốt nghiệp THPT 2026</b><span>Kể cả học sinh đạt giải quốc gia, quốc tế.</span></li>
+<li><b>Xét học bạ THPT</b><span>Điểm 3 năm lớp 10, 11, 12 theo tổ hợp (thang 30).</span></li>
+<li><b>Đánh giá năng lực ĐH Quốc gia Hà Nội</b><span>Quy đổi về thang điểm 30.</span></li>
+<li><b>Đánh giá tư duy ĐH Bách khoa Hà Nội</b><span>Quy đổi về thang điểm 30.</span></li>
+<li><b>Đánh giá năng lực ĐH Sư phạm Hà Nội</b><span>Quy đổi về thang điểm 30.</span></li>
+</ol>
+<details><summary>Xem 21 tổ hợp môn xét tuyển</summary>
+<div class="chips" id="chips"></div></details>
+</section>
+
+<section id="vi-sao" class="rv">
+<div class="eyebrow">Vì sao chọn TBU</div>
+<h2>Học thực tế, an tâm chi phí</h2>
+<div class="feat">
+<div><b>Một mức học phí</b><span>Giữ nguyên trong toàn khóa 4 năm.</span></div>
+<div><b>Học gắn với doanh nghiệp</b><span>Thực tập, kiến tập và dự án thực tế ngay trong quá trình học.</span></div>
+<div><b>Hơn 500 máy tính cấu hình cao</b><span>Cùng ký túc xá, khu thể thao, nhà ăn và không gian xanh.</span></div>
+<div><b>Hai địa điểm đào tạo</b><span>Phường Thái Bình và Tòa Tháp đôi, 142–144 Lê Lợi, Hưng Yên.</span></div>
+</div>
+</section>
+</div>
+
+<div class="reg" id="dangky">
+<div class="wrap">
+<div class="eyebrow" style="color:#8CC4FF">Đăng ký</div>
+<h2>Nhận tư vấn tuyển sinh</h2>
+<p>Để lại thông tin, nhà trường sẽ liên hệ lại với bạn.</p>
+<form id="f">
+<input name="n" placeholder="Họ và tên" autocomplete="name" required>
+<input name="p" type="tel" inputmode="tel" placeholder="Số điện thoại" autocomplete="tel" required>
+<select name="m" id="sel" aria-label="Ngành quan tâm"></select>
+<button class="btn b1" type="submit">Gửi đăng ký</button>
+</form>
+<div class="ok" id="ok" role="status">Cảm ơn bạn! Thông tin đã được ghi nhận (bản demo, chưa lưu vào máy chủ).</div>
+</div>
+</div>
+
+<footer><div class="wrap">
+<b>Trường Đại học Thái Bình</b>
+<p>Phường Thái Bình và Tòa Tháp đôi, 142–144 Lê Lợi, phường Trần Hưng Đạo, tỉnh Hưng Yên</p>
+<p>Website: tbu.edu.vn · Số liệu mùa tuyển sinh 2026 (Báo Giáo dục Việt Nam, 14/7/2026). Xem đề án chính thức của trường.</p>
+</div></footer>
+
+<div class="bar"><a class="btn b3" href="#dangky">Đăng ký tư vấn</a><a class="btn b2" style="color:var(--navy);border-color:var(--line)" href="#nganh">Ngành học</a></div>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+<script>
+(function(){
+var G={'Kinh tế – Tài chính':['Kinh tế','Quản trị kinh doanh','Kế toán','Tài chính – Ngân hàng'],
+'Kỹ thuật – Công nghệ':['Công nghệ thông tin','Công nghệ kỹ thuật cơ khí','Công nghệ kỹ thuật điện – điện tử'],
+'Luật – Chính trị':['Luật','Chính trị học','Quan hệ quốc tế']};
+var $=function(s){return document.querySelector(s)},keys=['Tất cả'].concat(Object.keys(G)),cur='Tất cả';
+function all(){var a=[];Object.keys(G).forEach(function(k){G[k].forEach(function(n){a.push([n,k])})});return a}
+function draw(){
+ $('#tabs').innerHTML=keys.map(function(k){return'<button class="tab" role="tab" aria-selected="'+(k===cur)+'" data-k="'+k+'">'+k+'</button>'}).join('');
+ var l=all().filter(function(x){return cur==='Tất cả'||x[1]===cur});
+ $('#grid').innerHTML=l.map(function(x){return'<div class="card"><i>'+x[0].charAt(0)+'</i><div><b>'+x[0]+'</b><small>'+x[1]+(x[0]==='Luật'?' · sàn 18':'')+'</small></div></div>'}).join('')}
+$('#tabs').addEventListener('click',function(e){var b=e.target.closest('.tab');if(b){cur=b.dataset.k;draw()}});
+draw();
+$('#sel').innerHTML='<option value="">Ngành quan tâm</option>'+all().map(function(x){return'<option>'+x[0]+'</option>'}).join('');
+$('#chips').innerHTML='A00 A01 B00 C00 C01 C02 C03 C04 C14 D01 D15 D07 D14 X01 X02 X03 X25 X26 X27 X70 X78'.split(' ').map(function(c){return'<span>'+c+'</span>'}).join('');
+$('#f').addEventListener('submit',function(e){e.preventDefault();$('#ok').style.display='block';this.reset()});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.08});
+document.querySelectorAll('.rv').forEach(function(n){io.observe(n)});
+/* hero bubbles */
+var cv=$('#bg'),x=cv.getContext('2d'),W,H,D,B=[],run=true,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function rs(){D=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*D;cv.height=H*D;x.setTransform(D,0,0,D,0,0)}
+rs();addEventListener('resize',rs);
+for(var i=0;i<(innerWidth<760?22:40);i++)B.push({x:Math.random(),y:Math.random(),r:3+Math.random()*14,v:.02+Math.random()*.05,p:Math.random()*6});
+function tick(t){requestAnimationFrame(tick);if(!run)return;x.clearRect(0,0,W,H);
+ B.forEach(function(b){b.y-=b.v*.016;if(b.y<-.05){b.y=1.05;b.x=Math.random()}
+  var px=b.x*W+Math.sin(t/1600+b.p)*10,py=b.y*H,g=x.createRadialGradient(px,py,0,px,py,b.r);g.addColorStop(0,'rgba(255,255,255,.38)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.beginPath();x.arc(px,py,b.r,0,6.3);x.fill()})}
+if(!rm){requestAnimationFrame(tick);new IntersectionObserver(function(e){run=e[0].isIntersecting}).observe(cv)}
+/* snow transition: flakes fly up, then jump to section */
+var sc=$('#snow'),sx=sc.getContext('2d'),F=[],busy=false,last=0,sp=document.createElement('canvas');
+sp.width=sp.height=64;(function(){var q=sp.getContext('2d');q.translate(32,32);q.strokeStyle='#fff';q.lineCap='round';q.shadowColor='rgba(11,95,216,.8)';q.shadowBlur=6;q.lineWidth=4;var R=23;
+ for(var i=0;i<6;i++){q.save();q.rotate(i*Math.PI/3);q.beginPath();q.moveTo(0,0);q.lineTo(0,-R);q.moveTo(0,-R*.55);q.lineTo(-R*.25,-R*.82);q.moveTo(0,-R*.55);q.lineTo(R*.25,-R*.82);q.stroke();q.restore()}})();
+function burst(ox,oy){
+ var w=innerWidth,h=innerHeight,d=Math.min(devicePixelRatio||1,2),n=w<760?70:120;
+ sc.width=w*d;sc.height=h*d;sx.setTransform(d,0,0,d,0,0);
+ for(var i=0;i<n;i++){var a=i<n*.55;F.push({x:a?ox+(Math.random()-.5)*50:Math.random()*w,y:a?oy:h+10,vx:(Math.random()-.5)*(a?260:90),vy:-(260+Math.random()*420),s:12+Math.random()*20,r:Math.random()*6,vr:(Math.random()-.5)*4,t:-Math.random()*.25,L:1.1+Math.random()*.7})}
+ if(!busy){busy=true;last=performance.now();requestAnimationFrame(snow)}}
+function snow(now){var dt=Math.min(.05,(now-last)/1000);last=now;var w=innerWidth,h=innerHeight;sx.clearRect(0,0,w,h);
+ F=F.filter(function(f){f.t+=dt;if(f.t<0)return true;if(f.t>f.L)return false;
+  f.x+=f.vx*dt;f.y+=f.vy*dt;f.vx*=1-dt*.6;f.r+=f.vr*dt;var p=f.t/f.L,al=p<.12?p/.12:1-(p-.12)/.88;
+  sx.save();sx.globalAlpha=Math.max(0,al);sx.translate(f.x,f.y);sx.rotate(f.r);sx.drawImage(sp,-f.s/2,-f.s/2,f.s,f.s);sx.restore();return true});
+ if(F.length)requestAnimationFrame(snow);else{busy=false;sx.clearRect(0,0,w,h)}}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();
+ var id=a.getAttribute('href').slice(1),t=id?document.getElementById(id):null,r=a.getBoundingClientRect();
+ function go(){if(t)t.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'});else scrollTo({top:0,behavior:rm?'auto':'smooth'})}
+ if(rm){go();return}
+ burst(r.left+r.width/2,r.top+r.height/2);setTimeout(go,380)});
+})();
+</script>
+</body>
+</html>
